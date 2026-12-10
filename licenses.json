@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": 1796846787880,
+ "at": 1796920641846,
  "revoked": [
   "206d2788a937a80b",
   "710f5526d17eea8d",
@@ -10,5 +10,7 @@
   "37843adf633e1533": 1799525187880,
   "8f5e80f6fbacd735": 1799510260630
  },
- "sig": "VYCm1wL21Mtvk9NWGyBczlHcpAXOIOESjBPgHmhXBLo9cVK49-9ovpY7jzDhjbjErmfZAZXsdDUysgBmuOFTCw"
+ "trialOff": true,
+ "sig": "6rOokuHo8j-PB8wB_owmZv-KgPfCW1AdSoQdBmodfs87X6IPrRYB6RQIJAcVxTe2sXBuXqYJ5hMeF8eYwDv4Bw",
+ "tsig": "AFcdEWhAvdXeU-PWYiXwIqsCQg0_9rGlTw5HPdSIgjXsLOaNwWbG-SPBTw6Efx_18YZWSv8tcgPkPjd5bKYHAg"
 }
